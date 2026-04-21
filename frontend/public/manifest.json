@@ -1,0 +1,43 @@
+{
+  "short_name": "FraudShield",
+  "name": "FraudShield — AI Fraud Detection",
+  "description": "AI-powered credit card fraud detection and monitoring portal",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0d0f1a",
+  "background_color": "#0d0f1a",
+  "categories": ["finance", "security"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "View fraud overview"
+    },
+    {
+      "name": "Fraud Alerts",
+      "url": "/alerts",
+      "description": "Check fraud alerts"
+    },
+    {
+      "name": "SMS Parser",
+      "url": "/sms-parser",
+      "description": "Parse bank SMS"
+    }
+  ]
+}
